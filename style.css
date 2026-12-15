@@ -1,0 +1,137 @@
+/* General */
+body {
+    background-color: black;
+    color: whitesmoke;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h5 {
+    font-size: 16px;
+}
+
+hr {
+    border-color: rgb(67, 67, 67);
+    border-width: 4px;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(67, 67, 67);
+    padding: 6px;
+}
+
+.navbar-brand {
+    color: whitesmoke;
+    font-size: 20px;
+}
+
+.navbar .nav-link {
+    color: darkgray;
+    margin-left: 12px;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+    color: whitesmoke;
+}
+
+.navbar .nav-link.active {
+    color: whitesmoke;
+    font-weight: bold;
+}
+
+.navbar-toggler {
+    border-color: rgb(67, 67, 67);
+}
+
+/* Projects */
+.project-card {
+    background-color: rgb(40, 40, 40);
+    color: whitesmoke;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    background-color: rgb(48, 48, 48);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-card .card-body {
+    padding: 12px;
+}
+
+/* Profile */
+.profile-picture {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Project Details */
+#projectModal .modal-dialog {
+    width: 180vh;
+}
+
+#projectModal .modal-body {
+    scrollbar-color: rgb(67, 67, 67) rgb(20, 20, 20);
+}
+
+.project-modal {
+    background-color: rgb(20, 20, 20);
+    color: whitesmoke;
+    border: 1px solid rgb(67, 67, 67);
+    border-radius: 12px;
+}
+
+.project-modal .modal-body {
+    padding: 12px 10%;
+}
+
+.project-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.project-gallery img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 12px;
+}
+
+#modal-description a {
+    color: darkgray;
+    transition: color 0.2s ease;
+}
+
+#modal-description a:hover {
+    color: whitesmoke;
+}
+
+.modal-backdrop.show {
+    opacity: 0.75;
+}
