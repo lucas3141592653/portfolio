@@ -91,7 +91,9 @@ hr {
 
 /* Project Details */
 #projectModal .modal-dialog {
-    width: 180vh;
+    width: calc(100% - 2rem);
+    max-width: 1000px;
+    margin: 1rem auto;
 }
 
 #projectModal .modal-body {
@@ -134,4 +136,33 @@ hr {
 
 .modal-backdrop.show {
     opacity: 0.75;
+}
+
+/* Mobile Modal */
+@media (max-width: 576px) {
+
+    #projectModal .modal-dialog {
+        width: calc(100% - 1rem);
+        max-width: none;
+        margin: 0.5rem auto;
+    }
+
+    .project-modal .modal-body {
+        padding: 12px 16px;
+    }
+
+    #modal-title {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+        overflow-wrap: break-word;
+    }
+
+    #modal-description {
+        overflow-wrap: break-word;
+    }
+
+    .project-gallery img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
 }
