@@ -45,7 +45,14 @@ const portfolios = {
         },
         {
             title: "3D Models",
-            image: "images/3D/Models/DigitalTwinAsset1.png"
+            image: "images/3D/Models/DigitalTwinAsset1.png",
+            description:
+            `
+            Under construction.
+            `,
+            gallery:
+            [
+            ]
         },
         {
             title: "3D Animations",
